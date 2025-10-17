@@ -1,0 +1,18 @@
+1. Tower of Hanoi
+
+#Konsep
+Masalah Tower of Hanoi melibatkan tiga tiang (A, B, C) dan sejumlah cakram dengan ukuran berbeda.
+Tujuannya: memindahkan seluruh cakram dari tiang A (source) ke C (destination), menggunakan B (auxiliary) sebagai bantuan, tanpa menaruh cakram besar di atas yang lebih kecil.
+
+#Logika Rekursif
+Untuk memindahkan n cakram dari A → C:
+    1. Pindahkan n-1 cakram dari A → B (menggunakan C sebagai bantu).
+    2. Pindahkan 1 cakram terbesar dari A → C.
+    3. Pindahkan kembali n-1 cakram dari B → C (menggunakan A sebagai bantu).
+
+#Kompleksitas Waktu
+Jumlah langkah = 2^n - 1
+Sehingga kompleksitas waktunya adalah:
+O(2ⁿ) — eksponensial.
+Kompleksitas ruang (space complexity) karena rekursi juga O(n).
+

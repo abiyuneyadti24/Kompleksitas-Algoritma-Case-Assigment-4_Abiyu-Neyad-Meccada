@@ -1,0 +1,16 @@
+2. Tree Traversal 
+
+#Konsep
+Traversal pohon berarti mengunjungi setiap node dalam struktur data pohon.
+Ada tiga jenis traversal utama (berbasis rekursi):
+    1. Inorder (kiri – akar – kanan)
+    → menghasilkan urutan naik jika pohon adalah Binary Search Tree (BST).
+    2. Preorder (akar – kiri – kanan)
+    → digunakan untuk membuat salinan pohon atau menulis struktur pohon.
+    3. Postorder (kiri – kanan – akar)
+    → digunakan untuk menghapus pohon (hapus anak dulu, baru induk).
+
+#Kompleksitas Waktu & Ruang
+Traversal mengunjungi setiap node sekali, sehingga:
+    - Time complexity: O(n)
+    - Space complexity: O(h) (h = tinggi pohon, maksimal n pada pohon tidak seimbang)
